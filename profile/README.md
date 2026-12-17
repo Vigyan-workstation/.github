@@ -17,12 +17,11 @@
 
 ---
 
-### Commercial Offerings (ExperimentLab.in)
+### Services (ExperimentLab.in)
 
-- **Commercial Domain Model Licenses (`₹4L–₹8L/yr`)**: Turnkey GGUF models for Silicon RTL/EDA, PhD Math, BioMed, and Vidhi Statutory Law.
-- **Sovereign Fine-Tuning Sprints (`₹12L–₹18L`)**: 4-week on-premise SFT/DPO on your internal GPU cluster with zero cloud data egress.
-- **Benchmark & Evaluation as a Service (`₹3L–₹5L/run`)**: Independent formal verification against 500-question gold suites + signed `.rcpt`.
-- **Annual Retainers (`₹4L–₹6L/yr`)**: Quarterly checkpoint updates, LanceDB statutory packs, and enterprise SLA.
+- **Custom Fine-Tuning** — Private domain-adapted SLMs (`QLoRA`, `DPO`, `CPT`, GGUF quantization) trained in your VPC or on-premise GPUs with zero data egress.
+- **Benchmark & Evaluation as a Service** — Independent adversarial red-teaming, formal verification (`Z3 + SymEngine`), and signed `.rcpt` compliance evidence (DPDP / EU AI Act).
+- **Enterprise Workstation Licensing** — Commercial licensing, custom domain packs, and SLA support for **Vigyan Pro** and **ChakraSat AI**.
 
 ---
 
